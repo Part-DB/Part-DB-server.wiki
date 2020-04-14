@@ -21,4 +21,6 @@ A placeholder has the format `%%PLACEHOLDER%%` and will be filled with the concr
 | `%%ID%%`  | The internal ID of the part  | 24  |
 | `%%NAME%%`  | The name of the part  | ATMega328  |
 | `%%CATEGORY%%`  | The name of the category (without path)  | AVRs  |
-| `%%CAT_FULL%%`  | The full path of the category  | Aktiv->MCUs->AVRs  |
+| `%%CATEGORY_FULL%%`  | The full path of the category  | Aktiv->MCUs->AVRs  |
+| `%%MANUFACTURER%%`  | The name of the manufacturer  | Atmel  |
+| `%%MANUFACTURER_FULL%%`  | The full path of the manufacturer  | Halbleiterhersteller->Atmel  |
