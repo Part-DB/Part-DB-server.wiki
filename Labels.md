@@ -30,3 +30,7 @@ A placeholder has the format `%%PLACEHOLDER%%` and will be filled with the concr
 | `%%MPN%%`  | The manufacturer product number | BC547ACT |
 | `%%TAGS%%` | The tags of the part | SMD, Tag1 |
 | `%%M_STATUS%%` | The manufacturing status of the part | Active |
+| `%%DESCRIPTION%%` | The rich text description of the part | *NPN* |
+| `%%DESCRIPTION_T%%` | The description as plain text | NPN |
+| `%%COMMENT%% | The rich text comment of the part | |
+| `%%COMMENT_T%% | The comment as plain text | |
