@@ -26,3 +26,4 @@ A placeholder has the format `%%PLACEHOLDER%%` and will be filled with the concr
 | `%%MANUFACTURER_FULL%%`  | The full path of the manufacturer  | Halbleiterhersteller->Atmel  |
 | `%%FOOTPRINT%%`  | The name of the footprint (without path)  | DIP-32  |
 | `%%FOOT_FULL%%`  | The full path of the footprint  | Bedrahtet->DIP->DIP-32  |
+| `%%MASS%%` | The mass of the part | 123.4 g |
