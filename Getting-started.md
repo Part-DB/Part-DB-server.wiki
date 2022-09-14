@@ -2,6 +2,8 @@
 
 After Part-DB you should begin with customizing the settings, and setting up the basic structures.
 
+## Customize config files
+
 ## Change password, Set up Two-Factor-Authentication & Customize User settings
 
 If you have not already done, you should change your user password. You can do this in the user settings (available in the navigation bar drop down with the user symbol).
