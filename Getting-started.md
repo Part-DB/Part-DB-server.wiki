@@ -35,9 +35,14 @@ In the configuration tab you can also override global settings, like your prefer
 When logged in as administrator, you can open the users menu in the `Tools` section of the sidebar under `System -> Users`.
 At this page you can create new users, change their passwords and settings and change their permissions.
 For each user which should use Part-DB you should setup a own account, so that tracking of what user did what works properly.
+![image](https://user-images.githubusercontent.com/5410681/193269065-cf0695b9-21bd-4697-87ab-1557197ef0f6.png)
+
 
 You should check the permissions for every user and ensure that they are in the intended way, and no user has more permissions than he needs.
 For each capability you can choose between allow, forbid and inherit. In the last case, the permission is determined by the group a user has (if no group is chosen, it equals forbid)
+
+![image](https://user-images.githubusercontent.com/5410681/193269185-3a783628-44ca-4dcf-9629-fc6af2e39709.png)
+
 
 ### Anonymous user
 The `anonymous` user is special, as its settings and permissions are used for everybody who is not logged in. By default the anonymous user has read capabilities for your parts. If your Part-DB instance is publicly available you maybe want to restrict the permissions.
