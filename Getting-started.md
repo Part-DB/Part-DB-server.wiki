@@ -27,9 +27,10 @@ In the user settings panel you can change account infos like your username, your
 In the configuration tab you can also override global settings, like your preferred UI language (which will automatically be applied after login), the timezone you are in (and in which times will be shown for you), your preferred currency (all money values will be shown converted to this to you, if possible) and the theme that should be used.
 </details>
 
-## Create groups users and customize permissions
+## Create groups, users and customize permissions
 <details>
 <summary>Click to expand</summary>
+
 ### Users
 When logged in as administrator, you can open the users menu in the `Tools` section of the sidebar under `System -> Users`.
 At this page you can create new users, change their passwords and settings and change their permissions.
