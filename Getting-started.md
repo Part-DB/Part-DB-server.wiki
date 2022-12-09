@@ -81,6 +81,19 @@ For every attachment type a list of allowed file types, which can be uploaded to
 
 </details>
 
+## Create Currencies
+<details>
+<summary>Click to expand</summary>
+If you want to save priceinformations for parts in a currency different to your global currency (by default Euro), you have to define the additional currencies you want to use under `Edit -> Currencies`:
+
+![image](https://user-images.githubusercontent.com/5410681/206698733-01e22c0b-c871-438a-a98d-f09f1c03fe90.png)
+
+You create a new currency, name it however you want (it is recommended to use the official name of the currency) and select the currency ISO code from the list and save it. The currency symbol is determined automatically from chose ISO code.
+You can define a exchange rate in terms of your base currency (e.g. how much euros is one unit of your currency worth) to convert the currencies values in your preferred display currency automatically. 
+
+
+</details>
+
 ## (Optional) Customize homepage banner
 <details>
 <summary>Click to expand</summary>
