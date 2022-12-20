@@ -4,7 +4,7 @@ This page explains the different concepts of Part-DB and what their intended use
 ## Part managment
 
 ### Part
-The 
+A part is the central concept of Part-DB. A part represents a single kind (or type) of a thing, like an electronic component, an device, an book or similar (depending on what you use Part-DB for). A part entity just represents a certain type of a thing, so if you have 1000 times an BC547 transistor you would create ONE part with the name BC547 and set its quantity to 1000.
 
 ## User System
 ### User
