@@ -1,6 +1,7 @@
 # Getting started
 
 After Part-DB you should begin with customizing the settings, and setting up the basic structures.
+Before starting its useful to read a bit about the [concepts of Part-DB](https://github.com/Part-DB/Part-DB-symfony/wiki/Concepts).
 
 ## Customize config files
 <details>
