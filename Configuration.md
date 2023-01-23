@@ -9,3 +9,5 @@ Following things can be changed for every user and a user can change it for hims
 * **Theme**: The theme to use for the frontend. Allows the user to choose the frontend design, he prefers.
 * **Prefered currency**: One of the defined currencies, in which all prices should be shown, if possible. Prices with other currencies will be converted to the price selected here
 
+## Environment variables (.env.local)
+The following configuration options can only be changed by the server administrator, by either changing the server variables, changing the `.env.local` file or setting env for your docker container:
