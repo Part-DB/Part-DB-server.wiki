@@ -1,0 +1,11 @@
+# Configuration options
+
+Part-DBs behavior can be configured to your needs. There are different kind of configuration options: Options which are user changable (changable dynamically via frontend), options which can be configured by environment variables, and options which are only configurable via symfony config files.
+
+## User changable
+Following things can be changed for every user and a user can change it for himself (if he has the correct permission for it). Configuration is either possible via the users own setting page (where you can also change the password) or via the user admin page:
+* **Language**: The language that the users prefers, and which will be used when no language is explicitly specified. Language can still always be changed via the language selector. By default the global configured language is used.
+* **Timezone**: The timezone which the user resides in and in which all dates and times should be shown. By default the globally configured language.
+* **Theme**: The theme to use for the frontend. Allows the user to choose the frontend design, he prefers.
+* **Prefered currency**: One of the defined currencies, in which all prices should be shown, if possible. Prices with other currencies will be converted to the price selected here
+
