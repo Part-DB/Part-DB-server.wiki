@@ -9,6 +9,7 @@ Here you can find documentation for the installation, configuration and usage of
 ## Usage
 * [The general concepts of Part-DB](Concepts)
 * [Getting started with Part-DB](Getting-started)
+* [Labels](Labels)
 
 
 ## Configuration
