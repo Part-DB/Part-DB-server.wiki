@@ -17,3 +17,4 @@ You can find a very brief guide of the installation in the README file. For more
 
 
 ## Configuration
+* [Configuration of Part-DB](Configuration)
