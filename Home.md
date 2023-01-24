@@ -13,6 +13,7 @@ You can find a very brief guide of the installation in the README file. For more
 ## Usage
 * [The general concepts of Part-DB](Concepts)
 * [Getting started with Part-DB](Getting-started)
+* [Backup and Restore Data](Backup-&-Restore-Data)
 * [Labels](Labels)
 
 
